@@ -1,2 +1,1 @@
-This is new line
-This is modified data 
+welcome to git
